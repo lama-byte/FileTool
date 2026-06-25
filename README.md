@@ -188,9 +188,9 @@ File renamed successfully.
 
 ## 🗂️ Team Members & Roles
 
-| Name | Student ID | Role |
-|------|------------|------|
-| Lama Alowaydhi | 4454921 | Team Leader — responsible for developing the copy and move commands |
-| Haneen Alharbi | 4453297 | Developer — responsible for implementing the list and help commands |
-| Shouq Aljohani | 4453834 | Developer — responsible for implementing the rename and delete commands |
-| Layan Alabodui | 4454418 | Testing & Main Handler — responsible for testing all methods to identify uncovered cases, and managing the main command parser |
+| Name | Role |
+|------|------|
+| Lama Alowaydhi | Team Leader — responsible for developing the copy and move commands |
+| Haneen Alharbi | Developer — responsible for implementing the list and help commands |
+| Shouq Aljohani | Developer — responsible for implementing the rename and delete commands |
+| Layan Alabodui | Testing & Main Handler — responsible for testing all methods to identify uncovered cases, and managing the main command parser |
